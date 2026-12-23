@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there, I'm ValenciaBeagle 🛠️
 
-<!--
-**ValenciaBeagle/ValenciaBeagle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · speaks Romanian
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a systems programmer. Ctrl+C, Ctrl+V enthusiast. Based in Lagos Nigeria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into self-hosting and calligraphy. Trying to keep the plants alive.
+
+**What do you work with?**
+Go & Docker, Python & pandas, Kotlin & Android, OCaml, SQL & PostgreSQL, PHP, JavaScript.
+
+_Always happy to talk shop._
